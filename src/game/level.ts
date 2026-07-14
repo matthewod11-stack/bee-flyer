@@ -1,0 +1,73 @@
+import { POLLEN_PICKUP_RADIUS } from './constants'
+import type { BackyardLevel } from './types'
+
+export const backyardLevel: BackyardLevel = {
+  bounds: {
+    min: { x: -14, y: 0.8, z: -10 },
+    max: { x: 14, y: 7.5, z: 12 },
+  },
+  pollen: [
+    { id: 'pollen-pool-shrub', position: { x: -9, y: 2.2, z: -4 }, radius: POLLEN_PICKUP_RADIUS, value: 1, collected: false },
+    { id: 'pollen-patio-pot', position: { x: 8, y: 2.1, z: 6 }, radius: POLLEN_PICKUP_RADIUS, value: 1, collected: false },
+    { id: 'pollen-pergola-vine', position: { x: 3, y: 4.2, z: 8 }, radius: POLLEN_PICKUP_RADIUS, value: 1, collected: false },
+    { id: 'pollen-deck-planter', position: { x: 10, y: 2.6, z: -2 }, radius: POLLEN_PICKUP_RADIUS, value: 1, collected: false },
+    { id: 'pollen-shed-bed', position: { x: -4, y: 2.4, z: -8 }, radius: POLLEN_PICKUP_RADIUS, value: 1, collected: false },
+  ],
+  flowers: [
+    {
+      id: 'flower-poppy',
+      species: 'California poppy',
+      tier: 1,
+      position: { x: -10, y: 1.5, z: 8 },
+      radius: 1.1,
+      requiredPollen: 1,
+      deliveredPollen: 0,
+      deliveryProgress: 0,
+      score: 100,
+      completed: false,
+    },
+    {
+      id: 'flower-sage',
+      species: 'Hummingbird sage',
+      tier: 2,
+      position: { x: 11, y: 1.7, z: 4 },
+      radius: 1.2,
+      requiredPollen: 2,
+      deliveredPollen: 0,
+      deliveryProgress: 0,
+      score: 250,
+      completed: false,
+    },
+    {
+      id: 'flower-buckwheat',
+      species: 'California buckwheat',
+      tier: 3,
+      position: { x: -8, y: 1.8, z: -7 },
+      radius: 1.35,
+      requiredPollen: 3,
+      deliveredPollen: 0,
+      deliveryProgress: 0,
+      score: 450,
+      completed: false,
+    },
+    {
+      id: 'flower-lupine',
+      species: 'Silver bush lupine',
+      tier: 2,
+      position: { x: 6, y: 1.9, z: -7 },
+      radius: 1.2,
+      requiredPollen: 2,
+      deliveredPollen: 0,
+      deliveryProgress: 0,
+      score: 250,
+      completed: false,
+    },
+  ],
+  obstacles: [
+    { id: 'pool-water', label: 'Pool water', position: { x: -1, y: 0.7, z: -1 }, halfExtents: { x: 7.5, y: 0.5, z: 3.2 } },
+    { id: 'pergola-post-left', label: 'Pergola post', position: { x: 8, y: 2.6, z: 7 }, halfExtents: { x: 0.35, y: 2.6, z: 0.35 } },
+    { id: 'pergola-post-right', label: 'Pergola post', position: { x: 3, y: 2.6, z: 7 }, halfExtents: { x: 0.35, y: 2.6, z: 0.35 } },
+    { id: 'patio-chair', label: 'Patio chair', position: { x: 6, y: 1.2, z: 3 }, halfExtents: { x: 1.1, y: 1.2, z: 1 } },
+    { id: 'deck-rail', label: 'Deck rail', position: { x: 12, y: 1.5, z: 0 }, halfExtents: { x: 0.4, y: 1.5, z: 4.5 } },
+  ],
+}
